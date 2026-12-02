@@ -2,12 +2,12 @@
   import { onMount } from "svelte";
   import Swal, { type SweetAlertResult } from "sweetalert2";
 
-  import TableSkeleton from "$lib/components/TableSkeleton.svelte";
-  import PaginationTable from "$lib/components/PaginationTable.svelte";
+  import TableSkeleton from "#lib/components/TableSkeleton.svelte";
+  import PaginationTable from "#lib/components/PaginationTable.svelte";
 
-  import HashHelper from "$lib/helpers/hash_helper";
+  import HashHelper from "#lib/helpers/hash_helper.ts";
 
-  import { cardAnimate } from "$lib/utils/animate";
+  import { cardAnimate } from "#lib/utils/animate.ts";
 
   import { deleteData, fetchData } from "./index";
 

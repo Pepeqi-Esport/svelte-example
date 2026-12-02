@@ -1,7 +1,7 @@
-import ProductCategoryApi from "$lib/api/product_category_api";
+import ProductCategoryApi from "#lib/api/product_category_api.ts";
 
-import { blockCard, unblockCard } from "$lib/utils/block_ui";
-import { notifyDanger, notifySuccess } from "$lib/utils/izi_toast";
+import { blockCard, unblockCard } from "#lib/utils/block_ui.ts";
+import { notifyDanger, notifySuccess } from "#lib/utils/izi_toast.ts";
 
 function validateForm(form: Record<any, any>) {
   let createFormDocumentElement = document.getElementById("createForm");

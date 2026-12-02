@@ -1,11 +1,11 @@
-import ProductCategoryApi from "$lib/api/product_category_api";
+import ProductCategoryApi from "#lib/api/product_category_api.ts";
 
-import CheckHelper from "$lib/helpers/check_helper";
-import HashHelper from "$lib/helpers/hash_helper";
+import CheckHelper from "#lib/helpers/check_helper.ts";
+import HashHelper from "#lib/helpers/hash_helper.ts";
 
-import { blockCard, unblockCard } from "$lib/utils/block_ui";
+import { blockCard, unblockCard } from "#lib/utils/block_ui.ts";
 
-import { notifyDanger, notifySuccess } from "$lib/utils/izi_toast";
+import { notifyDanger, notifySuccess } from "#lib/utils/izi_toast.ts";
 
 async function fetchData(request: Record<any, any>) {
   let filterPayload: Record<any, any> = {};

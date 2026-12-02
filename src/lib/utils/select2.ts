@@ -206,4 +206,15 @@ function _bindSelect2MultipleBackspaceFix(element: any) {
   });
 }
 
-export { loadSelect2, loadElementSelect2, loadSelect2Image, loadElementSelect2Image, loadSelect2Multiple, loadElementSelect2Multiple, loadSelect2Modal, loadElementSelect2Modal, loadSelect2MultipleModal, loadElementSelect2MultipleModal };
+export {
+  loadSelect2,
+  loadElementSelect2,
+  loadSelect2Image,
+  loadElementSelect2Image,
+  loadSelect2Multiple,
+  loadElementSelect2Multiple,
+  loadSelect2Modal,
+  loadElementSelect2Modal,
+  loadSelect2MultipleModal,
+  loadElementSelect2MultipleModal,
+};

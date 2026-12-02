@@ -1,11 +1,11 @@
 import { goto } from "$app/navigation";
 
-import AuthApi from "$lib/api/auth_api";
+import AuthApi from "#lib/api/auth_api.ts";
 
-import AuthHelper from "$lib/helpers/auth_helper";
+import AuthHelper from "#lib/helpers/auth_helper.ts";
 
-import { blockCard, unblockCard } from "$lib/utils/block_ui";
-import { notifyDanger } from "$lib/utils/izi_toast";
+import { blockCard, unblockCard } from "#lib/utils/block_ui.ts";
+import { notifyDanger } from "#lib/utils/izi_toast.ts";
 
 function validateForm(form: Record<any, any>) {
   let loginFormDocumentElement = document.getElementById("loginForm");

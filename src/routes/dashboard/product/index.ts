@@ -1,14 +1,14 @@
-import ProductApi from "$lib/api/product_api";
-import ProductCategoryApi from "$lib/api/product_category_api";
+import ProductApi from "#lib/api/product_api.ts";
+import ProductCategoryApi from "#lib/api/product_category_api.ts";
 
-import CheckHelper from "$lib/helpers/check_helper";
-import FormatterHelper from "$lib/helpers/formatter_helper";
-import HashHelper from "$lib/helpers/hash_helper";
+import CheckHelper from "#lib/helpers/check_helper.ts";
+import FormatterHelper from "#lib/helpers/formatter_helper.ts";
+import HashHelper from "#lib/helpers/hash_helper.ts";
 
-import { blockCard, unblockCard } from "$lib/utils/block_ui";
-import { loadElementDateFlatpickr } from "$lib/utils/flatpickr";
-import { notifyDanger, notifySuccess } from "$lib/utils/izi_toast";
-import { loadElementSelect2Modal } from "$lib/utils/select2";
+import { blockCard, unblockCard } from "#lib/utils/block_ui.ts";
+import { loadElementDateFlatpickr } from "#lib/utils/flatpickr.ts";
+import { notifyDanger, notifySuccess } from "#lib/utils/izi_toast.ts";
+import { loadElementSelect2Modal } from "#lib/utils/select2.ts";
 
 async function fetchProductCategory() {
   let payload = {

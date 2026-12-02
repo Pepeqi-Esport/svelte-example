@@ -26,7 +26,7 @@ export default class AuthHelper {
     return {
       user: user ? JSON.parse(user) : null,
       token: token ? token : null,
-      expiredAt: expiredAt ? expiredAt : null
+      expiredAt: expiredAt ? expiredAt : null,
     };
   }
 

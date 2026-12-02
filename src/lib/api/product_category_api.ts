@@ -1,7 +1,7 @@
 import axios from "axios";
 
-import AuthHelper from "$lib/helpers/auth_helper";
-import CheckHelper from "$lib/helpers/check_helper";
+import AuthHelper from "#lib/helpers/auth_helper.ts";
+import CheckHelper from "#lib/helpers/check_helper.ts";
 
 let API_URL = import.meta.env.VITE_API_URL;
 
@@ -24,21 +24,24 @@ export default class ProductCategoryApi {
       per_page: request.perPage,
       order_by: request.orderBy,
       order_type: request.orderType,
-      ...CheckHelper.isset(request.filter) && {
+      ...(CheckHelper.isset(request.filter) && {
         filter: request.filter,
-      },
+      }),
     };
 
-    return await axios.get(url, {
-      params: params,
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .get(url, {
+        params: params,
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 
   /**
@@ -57,24 +60,27 @@ export default class ProductCategoryApi {
       product_category_id: request.productCategoryId,
     };
 
-    return await axios.get(url, {
-      params: params,
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .get(url, {
+        params: params,
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 
   /**
-  ** Create product category
-  *
-  * @param request
-  * @return object
-  */
+   ** Create product category
+   *
+   * @param request
+   * @return object
+   */
   public static async createProductCategory(request: any) {
     let url = `${API_URL}/api/product-category/create`;
 
@@ -83,26 +89,29 @@ export default class ProductCategoryApi {
 
     let formData = new FormData();
 
-    formData.append('name', request.name);
-    formData.append('description', request.description);
+    formData.append("name", request.name);
+    formData.append("description", request.description);
 
-    return await axios.post(url, formData, {
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .post(url, formData, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 
   /**
- ** Update product category
- *
- * @param request
- * @return object
- */
+   ** Update product category
+   *
+   * @param request
+   * @return object
+   */
   public static async updateProductCategory(request: any) {
     let url = `${API_URL}/api/product-category/update`;
 
@@ -111,27 +120,30 @@ export default class ProductCategoryApi {
 
     let formData = new FormData();
 
-    formData.append('product_category_id', request.productCategoryId);
-    formData.append('name', request.name);
-    formData.append('description', request.description);
+    formData.append("product_category_id", request.productCategoryId);
+    formData.append("name", request.name);
+    formData.append("description", request.description);
 
-    return await axios.post(url, formData, {
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .post(url, formData, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 
   /**
- ** Delete product category
- *
- * @param request
- * @return object
- */
+   ** Delete product category
+   *
+   * @param request
+   * @return object
+   */
   public static async deleteProductCategory(request: any) {
     let url = `${API_URL}/api/product-category/delete`;
 
@@ -142,15 +154,18 @@ export default class ProductCategoryApi {
       product_category_id: request.productCategoryId,
     };
 
-    return await axios.delete(url, {
-      params: params,
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .delete(url, {
+        params: params,
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 }

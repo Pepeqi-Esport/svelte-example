@@ -1,19 +1,19 @@
 import { DateTime } from "luxon";
 
-import ProductCategoryApi from "$lib/api/product_category_api";
+import ProductCategoryApi from "#lib/api/product_category_api.ts";
 
-import ProductApi from "$lib/api/product_api";
+import ProductApi from "#lib/api/product_api.ts";
 
-import FormatterHelper from "$lib/helpers/formatter_helper";
-import HashHelper from "$lib/helpers/hash_helper";
+import FormatterHelper from "#lib/helpers/formatter_helper.ts";
+import HashHelper from "#lib/helpers/hash_helper.ts";
 
-import { blockCard, unblockCard } from "$lib/utils/block_ui";
-import { loadElementDropify } from "$lib/utils/dropify";
-import { loadElementDateFlatpickr } from "$lib/utils/flatpickr";
-import { notifyDanger, notifySuccess } from "$lib/utils/izi_toast";
-import { loadElementQuill } from "$lib/utils/quill";
-import { loadElementSelect2 } from "$lib/utils/select2";
-import CheckHelper from "$lib/helpers/check_helper";
+import { blockCard, unblockCard } from "#lib/utils/block_ui.ts";
+import { loadElementDropify } from "#lib/utils/dropify.ts";
+import { loadElementDateFlatpickr } from "#lib/utils/flatpickr.ts";
+import { notifyDanger, notifySuccess } from "#lib/utils/izi_toast.ts";
+import { loadElementQuill } from "#lib/utils/quill.ts";
+import { loadElementSelect2 } from "#lib/utils/select2.ts";
+import CheckHelper from "#lib/helpers/check_helper.ts";
 
 function validateForm(form: Record<any, any>) {
   let editFormDocumentElement = document.getElementById("editForm");
@@ -152,7 +152,7 @@ function validateForm(form: Record<any, any>) {
           price: price,
           publishedDate: publishedDate,
           ...(CheckHelper.isset(form.photoFile) && {
-            photoFile: form.photoFile
+            photoFile: form.photoFile,
           }),
         });
 

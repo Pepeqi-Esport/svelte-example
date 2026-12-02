@@ -6,9 +6,9 @@ export default class MetadataHelper {
    */
   public static getMetadata() {
     return {
-      title: 'Svelte Example',
-      description: '',
-      keywords: '',
+      title: "Svelte Example",
+      description: "",
+      keywords: "",
     };
   }
 }

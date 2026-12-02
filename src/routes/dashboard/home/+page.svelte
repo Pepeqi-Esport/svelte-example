@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from "svelte";
 
-  import { cardAnimate } from "$lib/utils/animate";
+  import { cardAnimate } from "#lib/utils/animate.ts";
 
   import { fetchData } from "./home";
 

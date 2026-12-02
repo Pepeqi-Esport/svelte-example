@@ -1,7 +1,7 @@
 import axios from "axios";
 
-import AuthHelper from "$lib/helpers/auth_helper";
-import CheckHelper from "$lib/helpers/check_helper";
+import AuthHelper from "#lib/helpers/auth_helper.ts";
+import CheckHelper from "#lib/helpers/check_helper.ts";
 
 let API_URL = import.meta.env.VITE_API_URL;
 
@@ -24,21 +24,24 @@ export default class ProductApi {
       per_page: request.perPage,
       order_by: request.orderBy,
       order_type: request.orderType,
-      ...CheckHelper.isset(request.filter) && {
+      ...(CheckHelper.isset(request.filter) && {
         filter: request.filter,
-      },
+      }),
     };
 
-    return await axios.get(url, {
-      params: params,
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .get(url, {
+        params: params,
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 
   /**
@@ -57,24 +60,27 @@ export default class ProductApi {
       product_id: request.productId,
     };
 
-    return await axios.get(url, {
-      params: params,
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .get(url, {
+        params: params,
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 
   /**
-  ** Create product
-  *
-  * @param request
-  * @return object
-  */
+   ** Create product
+   *
+   * @param request
+   * @return object
+   */
   public static async createProduct(request: any) {
     let url = `${API_URL}/api/product/create`;
 
@@ -83,33 +89,36 @@ export default class ProductApi {
 
     let formData = new FormData();
 
-    formData.append('product_category_id', String(request.productCategoryId));
-    formData.append('name', request.name);
-    formData.append('description', request.description);
-    formData.append('price', String(request.price));
-    formData.append('published_date', request.publishedDate);
+    formData.append("product_category_id", String(request.productCategoryId));
+    formData.append("name", request.name);
+    formData.append("description", request.description);
+    formData.append("price", String(request.price));
+    formData.append("published_date", request.publishedDate);
 
     if (request.photoFile) {
-      formData.append('photo_file', request.photoFile);
+      formData.append("photo_file", request.photoFile);
     }
 
-    return await axios.post(url, formData, {
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .post(url, formData, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 
   /**
- ** Update product
- *
- * @param request
- * @return object
- */
+   ** Update product
+   *
+   * @param request
+   * @return object
+   */
   public static async updateProduct(request: any) {
     let url = `${API_URL}/api/product/update`;
 
@@ -118,34 +127,37 @@ export default class ProductApi {
 
     let formData = new FormData();
 
-    formData.append('product_id', request.productId);
-    formData.append('product_category_id', request.productCategoryId);
-    formData.append('name', request.name);
-    formData.append('description', request.description);
-    formData.append('price', request.price);
-    formData.append('published_date', request.publishedDate);
+    formData.append("product_id", request.productId);
+    formData.append("product_category_id", request.productCategoryId);
+    formData.append("name", request.name);
+    formData.append("description", request.description);
+    formData.append("price", request.price);
+    formData.append("published_date", request.publishedDate);
 
     if (request.photoFile) {
-      formData.append('photo_file', request.photoFile);
+      formData.append("photo_file", request.photoFile);
     }
 
-    return await axios.post(url, formData, {
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .post(url, formData, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 
   /**
- ** Delete product
- *
- * @param request
- * @return object
- */
+   ** Delete product
+   *
+   * @param request
+   * @return object
+   */
   public static async deleteProduct(request: any) {
     let url = `${API_URL}/api/product/delete`;
 
@@ -156,15 +168,18 @@ export default class ProductApi {
       product_id: request.productId,
     };
 
-    return await axios.delete(url, {
-      params: params,
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    }).then(res => {
-      return res.data;
-    }).catch(err => {
-      return err.response.data;
-    });
+    return await axios
+      .delete(url, {
+        params: params,
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
+        return res.data;
+      })
+      .catch((err) => {
+        return err.response.data;
+      });
   }
 }

@@ -1,9 +1,9 @@
 <script lang="ts">
   import { onMount } from "svelte";
 
-  import AuthApi from "$lib/api/auth_api";
+  import AuthApi from "#lib/api/auth_api.ts";
 
-  import AuthHelper from "$lib/helpers/auth_helper";
+  import AuthHelper from "#lib/helpers/auth_helper.ts";
 
   type ThemeValue = "light" | "dark" | "system";
 

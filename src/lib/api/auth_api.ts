@@ -1,6 +1,6 @@
 import axios from "axios";
 
-import AuthHelper from "$lib/helpers/auth_helper";
+import AuthHelper from "#lib/helpers/auth_helper.ts";
 
 let API_URL = import.meta.env.VITE_API_URL;
 
@@ -16,15 +16,17 @@ export default class AuthApi {
 
     let formData = new FormData();
 
-    formData.append('email', request.email);
-    formData.append('password', request.password);
-    formData.append('name', request.name);
-    formData.append('profile_file', request.profileFile);
+    formData.append("email", request.email);
+    formData.append("password", request.password);
+    formData.append("name", request.name);
+    formData.append("profile_file", request.profileFile);
 
-    return await axios.post(url, formData).
-      then(res => {
+    return await axios
+      .post(url, formData)
+      .then((res) => {
         return res.data;
-      }).catch(err => {
+      })
+      .catch((err) => {
         return err.response.data;
       });
   }
@@ -40,13 +42,15 @@ export default class AuthApi {
 
     let formData = new FormData();
 
-    formData.append('email', request.email);
-    formData.append('password', request.password);
+    formData.append("email", request.email);
+    formData.append("password", request.password);
 
-    return await axios.post(url, formData)
-      .then(res => {
+    return await axios
+      .post(url, formData)
+      .then((res) => {
         return res.data;
-      }).catch(err => {
+      })
+      .catch((err) => {
         return err.response.data;
       });
   }
@@ -62,14 +66,16 @@ export default class AuthApi {
     let session = AuthHelper.getSession();
     let token = session.token;
 
-    return await axios.post(url, null, {
-      headers: {
-        "Authorization": `Bearer ${token}`,
-      },
-    })
-      .then(res => {
+    return await axios
+      .post(url, null, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      })
+      .then((res) => {
         return res.data;
-      }).catch(err => {
+      })
+      .catch((err) => {
         return err.response.data;
       });
   }

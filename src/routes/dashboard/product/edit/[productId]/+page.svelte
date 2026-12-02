@@ -2,15 +2,15 @@
   import { onMount, tick } from "svelte";
 
   import { page } from "$app/state";
-  import InputSkeleton from "$lib/components/InputSkeleton.svelte";
-  import TextareaSkeleton from "$lib/components/TextareaSkeleton.svelte";
+  import InputSkeleton from "#lib/components/InputSkeleton.svelte";
+  import TextareaSkeleton from "#lib/components/TextareaSkeleton.svelte";
 
-  import FormatterHelper from "$lib/helpers/formatter_helper";
-  import HashHelper from "$lib/helpers/hash_helper";
+  import FormatterHelper from "#lib/helpers/formatter_helper.ts";
+  import HashHelper from "#lib/helpers/hash_helper.ts";
 
-  import { cardAnimate } from "$lib/utils/animate";
-  import { formatNumberElement } from "$lib/utils/formatter";
-  import { loadRegex } from "$lib/utils/regex";
+  import { cardAnimate } from "#lib/utils/animate.ts";
+  import { formatNumberElement } from "#lib/utils/formatter.ts";
+  import { loadRegex } from "#lib/utils/regex.ts";
 
   import { fetchData, fetchProductCategory, validateForm } from "./edit";
 

@@ -1,5 +1,5 @@
-import ProductApi from "$lib/api/product_api";
-import ProductCategoryApi from "$lib/api/product_category_api";
+import ProductApi from "#lib/api/product_api.ts";
+import ProductCategoryApi from "#lib/api/product_category_api.ts";
 
 async function fetchData() {
   let payload = {

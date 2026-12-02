@@ -2,7 +2,7 @@
   import { onDestroy, onMount } from "svelte";
   import { Centrifuge } from "centrifuge";
 
-  import { cardAnimate } from "$lib/utils/animate";
+  import { cardAnimate } from "#lib/utils/animate.ts";
 
   let host = import.meta.env.VITE_CENTRIFUGO_HOST;
   let channel = import.meta.env.VITE_CENTRIFUGO_CHANNEL;

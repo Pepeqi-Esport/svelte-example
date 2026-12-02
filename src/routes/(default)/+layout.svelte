@@ -1,5 +1,5 @@
 <script lang="ts">
-  import MetadataHelper from "$lib/helpers/metadata_helper";
+  import MetadataHelper from "#lib/helpers/metadata_helper.ts";
 
   let { children } = $props();
 </script>

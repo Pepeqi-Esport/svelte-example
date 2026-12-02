@@ -3,10 +3,10 @@
 
   import { page } from "$app/state";
 
-  import InputSkeleton from "$lib/components/InputSkeleton.svelte";
-  import TextareaSkeleton from "$lib/components/TextareaSkeleton.svelte";
+  import InputSkeleton from "#lib/components/InputSkeleton.svelte";
+  import TextareaSkeleton from "#lib/components/TextareaSkeleton.svelte";
 
-  import { cardAnimate } from "$lib/utils/animate";
+  import { cardAnimate } from "#lib/utils/animate.ts";
 
   import { validateForm, fetchData } from "./edit";
 

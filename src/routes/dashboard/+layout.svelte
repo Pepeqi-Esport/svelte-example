@@ -1,11 +1,11 @@
 <script lang="ts">
   import { onMount } from "svelte";
 
-  import Footer from "$lib/components/Footer.svelte";
-  import Navbar from "$lib/components/Navbar.svelte";
-  import Sidebar from "$lib/components/Sidebar.svelte";
+  import Footer from "#lib/components/Footer.svelte";
+  import Navbar from "#lib/components/Navbar.svelte";
+  import Sidebar from "#lib/components/Sidebar.svelte";
 
-  import MetadataHelper from "$lib/helpers/metadata_helper";
+  import MetadataHelper from "#lib/helpers/metadata_helper.ts";
 
   let { children } = $props();
 

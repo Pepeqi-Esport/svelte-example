@@ -1,153 +1,157 @@
-<!DOCTYPE html>
-<html lang="en" class="layout-navbar-fixed layout-menu-fixed layout-compact" dir="ltr" data-skin="default"
-	data-assets-path="/assets/dashboard/" data-template="vertical-menu-template" data-bs-theme="light">
+<!doctype html>
+<html
+  lang="en"
+  class="layout-navbar-fixed layout-menu-fixed layout-compact"
+  dir="ltr"
+  data-skin="default"
+  data-assets-path="/assets/dashboard/"
+  data-template="vertical-menu-template"
+  data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="text-scale" content="scale" />
 
-<head>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<meta name="text-scale" content="scale" />
+    <link rel="shortcut icon" href="/assets/dashboard/custom/image/logo/logo.png" />
 
-	<link rel="shortcut icon" href="/assets/dashboard/custom/image/logo/logo.png" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet" />
 
-	<!-- Fonts -->
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link
-		href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
-		rel="stylesheet" />
+    <!-- Icons -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/fonts/iconify-icons.css" />
 
-	<!-- Icons -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/fonts/iconify-icons.css" />
+    <!-- Core CSS -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/pickr/pickr-themes.css" />
+    <link rel="stylesheet" href="/assets/dashboard/vendor/css/core.css" />
+    <link rel="stylesheet" href="/assets/dashboard/css/demo.css" />
 
-	<!-- Core CSS -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/pickr/pickr-themes.css" />
-	<link rel="stylesheet" href="/assets/dashboard/vendor/css/core.css" />
-	<link rel="stylesheet" href="/assets/dashboard/css/demo.css" />
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/node-waves/node-waves.css" />
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/typeahead-js/typeahead.css" />
 
-	<!-- Vendor CSS -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/node-waves/node-waves.css" />
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/typeahead-js/typeahead.css" />
+    <!-- jQuery -->
+    <script src="/assets/dashboard/vendor/libs/jquery/jquery.js"></script>
 
-	<!-- jQuery -->
-	<script src="/assets/dashboard/vendor/libs/jquery/jquery.js"></script>
+    <!-- jQuery Repeater -->
+    <script src="/assets/dashboard/vendor/libs/jquery-repeater/jquery-repeater.js"></script>
 
-	<!-- jQuery Repeater -->
-	<script src="/assets/dashboard/vendor/libs/jquery-repeater/jquery-repeater.js"></script>
+    <!-- Animate -->
+    <link rel="stylesheet" href="/assets/dashboard/custom/library/animate-css/animate.css" />
 
-	<!-- Animate -->
-	<link rel="stylesheet" href="/assets/dashboard/custom/library/animate-css/animate.css" />
+    <!-- Block UI -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/spinkit/spinkit.css" />
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/notiflix/notiflix.css" />
 
-	<!-- Block UI -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/spinkit/spinkit.css" />
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/notiflix/notiflix.css" />
+    <!-- BS Stepper -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/bs-stepper/bs-stepper.css" />
 
-	<!-- BS Stepper -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/bs-stepper/bs-stepper.css" />
+    <!-- Dropify -->
+    <link rel="stylesheet" href="/assets/dashboard/custom/library/dropify/css/dropify.css" />
 
-	<!-- Dropify -->
-	<link rel="stylesheet" href="/assets/dashboard/custom/library/dropify/css/dropify.css" />
+    <!-- Flatpickr -->
+    <link rel="stylesheet" href="/assets/dashboard/custom/library/flatpickr/flatpickr.css" />
+    <link rel="stylesheet" href="/assets/dashboard/custom/library/flatpickr/themes/material_blue.css" />
 
-	<!-- Flatpickr -->
-	<link rel="stylesheet" href="/assets/dashboard/custom/library/flatpickr/flatpickr.css" />
-	<link rel="stylesheet" href="/assets/dashboard/custom/library/flatpickr/themes/material_blue.css" />
+    <!-- * Form Validation -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/@form-validation/form-validation.css" />
+    <script src="/assets/dashboard/vendor/libs/@form-validation/popular.js"></script>
+    <script src="/assets/dashboard/vendor/libs/@form-validation/bootstrap5.js"></script>
+    <script src="/assets/dashboard/vendor/libs/@form-validation/auto-focus.js"></script>
 
-	<!-- * Form Validation -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/@form-validation/form-validation.css" />
-	<script src="/assets/dashboard/vendor/libs/@form-validation/popular.js"></script>
-	<script src="/assets/dashboard/vendor/libs/@form-validation/bootstrap5.js"></script>
-	<script src="/assets/dashboard/vendor/libs/@form-validation/auto-focus.js"></script>
+    <!-- Izi Toast -->
+    <link rel="stylesheet" href="/assets/dashboard/custom/library/izi-toast/css/iziToast.min.css" />
+    <script src="/assets/dashboard/custom/library/izi-toast/js/iziToast.min.js"></script>
 
-	<!-- Izi Toast -->
-	<link rel="stylesheet" href="/assets/dashboard/custom/library/izi-toast/css/iziToast.min.css">
-	<script src="/assets/dashboard/custom/library/izi-toast/js/iziToast.min.js"></script>
+    <!-- Lightbox2 -->
+    <link rel="stylesheet" href="/assets/dashboard/custom/library/lightbox2/css/lightbox.css" />
+    <script src="/assets/dashboard/custom/library/lightbox2/js/lightbox.js"></script>
 
-	<!-- Lightbox2 -->
-	<link rel="stylesheet" href="/assets/dashboard/custom/library/lightbox2/css/lightbox.css" />
-	<script src="/assets/dashboard/custom/library/lightbox2/js/lightbox.js"></script>
+    <!-- Moment -->
+    <script src="/assets/dashboard/vendor/libs/moment/moment.js"></script>
 
-	<!-- Moment -->
-	<script src="/assets/dashboard/vendor/libs/moment/moment.js"></script>
+    <!-- Nprogress -->
+    <link rel="stylesheet" href="/assets/dashboard/custom/library/nprogress/nprogress.css" />
 
-	<!-- Nprogress -->
-	<link rel="stylesheet" href="/assets/dashboard/custom/library/nprogress/nprogress.css" />
+    <!-- Quill -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/quill/typography.css" />
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/highlight/highlight.css" />
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/quill/katex.css" />
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/quill/editor.css" />
 
-	<!-- Quill -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/quill/typography.css" />
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/highlight/highlight.css" />
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/quill/katex.css" />
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/quill/editor.css" />
+    <!-- SweetAlert2 -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/sweetalert2/sweetalert2.css" />
+    <script src="/assets/dashboard/vendor/libs/sweetalert2/sweetalert2.js"></script>
 
-	<!-- SweetAlert2 -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/sweetalert2/sweetalert2.css" />
-	<script src="/assets/dashboard/vendor/libs/sweetalert2/sweetalert2.js"></script>
+    <!-- Select2 -->
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/select2/select2.css" />
+    <link rel="stylesheet" href="/assets/dashboard/vendor/libs/bootstrap-select/bootstrap-select.css" />
 
-	<!-- Select2 -->
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/select2/select2.css" />
-	<link rel="stylesheet" href="/assets/dashboard/vendor/libs/bootstrap-select/bootstrap-select.css" />
+    <!-- Helpers -->
+    <script src="/assets/dashboard/vendor/js/helpers.js"></script>
+    <script src="/assets/dashboard/vendor/js/template-customizer.js"></script>
+    <script src="/assets/dashboard/js/config.js"></script>
 
-	<!-- Helpers -->
-	<script src="/assets/dashboard/vendor/js/helpers.js"></script>
-	<script src="/assets/dashboard/vendor/js/template-customizer.js"></script>
-	<script src="/assets/dashboard/js/config.js"></script>
+    <!-- Style -->
+    <link rel="stylesheet" href="/assets/dashboard/custom/css/style.css" />
 
-	<!-- Style -->
-	<link rel="stylesheet" href="/assets/dashboard/custom/css/style.css" />
+    %sveltekit.head%
+  </head>
 
-	%sveltekit.head%
-</head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents">%sveltekit.body%</div>
 
-<body data-sveltekit-preload-data="hover">
-	<div style="display: contents">%sveltekit.body%</div>
+    <!-- Core JS -->
+    <script src="/assets/dashboard/vendor/libs/popper/popper.js"></script>
+    <script src="/assets/dashboard/vendor/js/bootstrap.js"></script>
+    <script src="/assets/dashboard/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+    <script src="/assets/dashboard/vendor/libs/node-waves/node-waves.js"></script>
 
-	<!-- Core JS -->
-	<script src="/assets/dashboard/vendor/libs/popper/popper.js"></script>
-	<script src="/assets/dashboard/vendor/js/bootstrap.js"></script>
-	<script src="/assets/dashboard/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
-	<script src="/assets/dashboard/vendor/libs/node-waves/node-waves.js"></script>
+    <script src="/assets/dashboard/vendor/libs/pickr/pickr.js"></script>
+    <script src="/assets/dashboard/vendor/libs/hammer/hammer.js"></script>
+    <script src="/assets/dashboard/vendor/libs/i18n/i18n.js"></script>
+    <script src="/assets/dashboard/vendor/libs/typeahead-js/typeahead.js"></script>
 
-	<script src="/assets/dashboard/vendor/libs/pickr/pickr.js"></script>
-	<script src="/assets/dashboard/vendor/libs/hammer/hammer.js"></script>
-	<script src="/assets/dashboard/vendor/libs/i18n/i18n.js"></script>
-	<script src="/assets/dashboard/vendor/libs/typeahead-js/typeahead.js"></script>
+    <!-- Block UI -->
+    <script src="/assets/dashboard/vendor/libs/notiflix/notiflix.js"></script>
 
-	<!-- Block UI -->
-	<script src="/assets/dashboard/vendor/libs/notiflix/notiflix.js"></script>
+    <!-- BS Stepper -->
+    <script src="/assets/dashboard/vendor/libs/bs-stepper/bs-stepper.js"></script>
 
-	<!-- BS Stepper -->
-	<script src="/assets/dashboard/vendor/libs/bs-stepper/bs-stepper.js"></script>
+    <!-- Dropify -->
+    <script src="/assets/dashboard/custom/library/dropify/js/dropify.js"></script>
 
-	<!-- Dropify -->
-	<script src="/assets/dashboard/custom/library/dropify/js/dropify.js"></script>
+    <!-- Flatpickr -->
+    <script src="/assets/dashboard/custom/library/flatpickr/flatpickr.js"></script>
+    <script src="/assets/dashboard/custom/library/flatpickr/l10n/id.js"></script>
 
-	<!-- Flatpickr -->
-	<script src="/assets/dashboard/custom/library/flatpickr/flatpickr.js"></script>
-	<script src="/assets/dashboard/custom/library/flatpickr/l10n/id.js"></script>
+    <!-- Formatter -->
+    <script src="/assets/dashboard/custom/helper/formatter.js"></script>
 
-	<!-- Formatter -->
-	<script src="/assets/dashboard/custom/helper/formatter.js"></script>
+    <!-- jQuery Sticky -->
+    <script src="/assets/dashboard/custom/library/jquery-sticky/jquery-sticky.js"></script>
+    <script src="/assets/dashboard/custom/library/jquery-sticky/form-sticky-action.js"></script>
 
-	<!-- jQuery Sticky -->
-	<script src="/assets/dashboard/custom/library/jquery-sticky/jquery-sticky.js"></script>
-	<script src="/assets/dashboard/custom/library/jquery-sticky/form-sticky-action.js"></script>
+    <!-- Nprogress -->
+    <script src="/assets/dashboard/custom/library/nprogress/nprogress.js"></script>
 
-	<!-- Nprogress -->
-	<script src="/assets/dashboard/custom/library/nprogress/nprogress.js"></script>
+    <!-- Quill -->
+    <script src="/assets/dashboard/vendor/libs/quill/katex.js"></script>
+    <script src="/assets/dashboard/vendor/libs/highlight/highlight.js"></script>
+    <script src="/assets/dashboard/vendor/libs/quill/quill.js"></script>
 
-	<!-- Quill -->
-	<script src="/assets/dashboard/vendor/libs/quill/katex.js"></script>
-	<script src="/assets/dashboard/vendor/libs/highlight/highlight.js"></script>
-	<script src="/assets/dashboard/vendor/libs/quill/quill.js"></script>
+    <!-- Select2 -->
+    <script src="/assets/dashboard/vendor/libs/select2/select2.js"></script>
+    <script src="/assets/dashboard/vendor/libs/bootstrap-select/bootstrap-select.js"></script>
+    <script src="/assets/dashboard/custom/helper/select2_translation.js"></script>
 
-	<!-- Select2 -->
-	<script src="/assets/dashboard/vendor/libs/select2/select2.js"></script>
-	<script src="/assets/dashboard/vendor/libs/bootstrap-select/bootstrap-select.js"></script>
-	<script src="/assets/dashboard/custom/helper/select2_translation.js"></script>
+    <!-- Sortable -->
+    <script src="/assets/dashboard/vendor/libs/sortablejs/sortable.js"></script>
 
-	<!-- Sortable -->
-	<script src="/assets/dashboard/vendor/libs/sortablejs/sortable.js"></script>
-
-	<!-- Menu + Main are loaded from +layout.svelte after mount (SPA / ssr=false) -->
-</body>
-
+    <!-- Menu + Main are loaded from +layout.svelte after mount (SPA / ssr=false) -->
+  </body>
 </html>

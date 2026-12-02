@@ -12,26 +12,30 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"lint": "prettier --check .",
 		"format": "prettier --write .",
-		"env:encrypt": "npx ts-node src/bin/env-cipher.ts encrypt",
-		"env:decrypt": "npx ts-node src/bin/env-cipher.ts decrypt"
+		"env:encrypt": "npx ts-node src/bin/env_cipher.ts encrypt",
+		"env:decrypt": "npx ts-node src/bin/env_cipher.ts decrypt"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-node": "^5.5.7",
-		"@sveltejs/kit": "^2.63.0",
-		"@sveltejs/vite-plugin-svelte": "^7.1.2",
+		"@sveltejs/adapter-node": "^6.0.6",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/vite-plugin-svelte": "^7.3.2",
 		"@types/jquery": "^4.0.1",
 		"@types/luxon": "^3.7.5",
-		"prettier": "^3.9.10",
-		"prettier-plugin-svelte": "^4.1.0",
-		"svelte": "^5.57.2",
-		"svelte-check": "^4.6.0",
+		"prettier": "^3.10.1",
+		"prettier-plugin-svelte": "^4.2.0",
+		"svelte": "^5.59.2",
+		"svelte-check": "^4.7.9",
 		"typescript": "^6.0.3",
-		"vite": "^8.3.4"
+		"vite": "^8.4.1"
 	},
 	"dependencies": {
-		"axios": "^1.20.0",
-		"centrifuge": "^5.7.4",
+		"axios": "^1.21.1",
+		"centrifuge": "^5.8.0",
 		"hashids": "^2.3.0",
 		"luxon": "^3.7.2"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
 	}
 }
